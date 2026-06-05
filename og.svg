@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.5" fill="rgba(26,26,26,0.04)"/>
+    </pattern>
+  </defs>
+
+  <!-- paper background -->
+  <rect width="1200" height="630" fill="#f5f1e8"/>
+  <rect width="1200" height="630" fill="url(#grain)"/>
+
+  <!-- top editorial rule -->
+  <rect x="0" y="0" width="1200" height="6" fill="#1a1a1a"/>
+
+  <!-- masthead -->
+  <g transform="translate(80, 60)">
+    <rect x="0" y="0" width="44" height="44" rx="4" fill="#1a1a1a"/>
+    <text x="22" y="29" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="22" fill="#f5f1e8">cpb</text>
+    <circle cx="36" cy="8" r="3" fill="#c8392e"/>
+    <text x="58" y="30" font-family="Georgia, 'Times New Roman', serif" font-weight="600" font-size="22" fill="#1a1a1a">Cold Pitch <tspan font-style="italic">Boss</tspan></text>
+  </g>
+
+  <!-- right-side meta -->
+  <g transform="translate(1120, 60)" text-anchor="end">
+    <text font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11" fill="#5c5750" letter-spacing="2">VOL. I · ISSUE 01</text>
+    <text y="20" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11" fill="#c8392e" letter-spacing="2">FREE FOREVER</text>
+  </g>
+
+  <!-- divider -->
+  <rect x="80" y="135" width="1040" height="1" fill="#e6dfd0"/>
+
+  <!-- editorial section label -->
+  <g transform="translate(80, 200)">
+    <rect x="0" y="-5" width="36" height="2" fill="#c8392e"/>
+    <text x="48" y="0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#c8392e">THE FREELANCER'S PRESS</text>
+  </g>
+
+  <!-- main headline -->
+  <text x="80" y="295" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="86" fill="#1a1a1a" letter-spacing="-2">An AI agent that</text>
+  <text x="80" y="395" font-family="Georgia, 'Times New Roman', serif" font-weight="500" font-style="italic" font-size="86" fill="#c8392e" letter-spacing="-2">cold-pitches</text>
+  <text x="430" y="395" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="86" fill="#1a1a1a" letter-spacing="-2">for you.</text>
+
+  <!-- subhead -->
+  <text x="80" y="465" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" fill="#5c5750">Researches prospects · writes the pitch · schedules follow-ups · never sends without your OK.</text>
+
+  <!-- footer rule -->
+  <rect x="80" y="525" width="1040" height="1" fill="#e6dfd0"/>
+
+  <!-- URL pill + license -->
+  <g transform="translate(80, 565)">
+    <rect x="0" y="-22" width="270" height="42" rx="4" fill="#1a1a1a"/>
+    <text x="20" y="6" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="18" fill="#f5f1e8">freelance.mikee.ai</text>
+  </g>
+
+  <g transform="translate(1120, 575)" text-anchor="end">
+    <text font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="14" fill="#5c5750">MIT licensed · open source · $0 forever</text>
+  </g>
+</svg>

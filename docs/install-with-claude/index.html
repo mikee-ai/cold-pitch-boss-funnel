@@ -1,0 +1,191 @@
+<!DOCTYPE html><html lang="en" class="bg-paper text-ink antialiased"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Hand the whole setup to Claude. You answer a few questions; Claude installs everything."><meta property="og:title" content="Install with Claude — the easy path — Cold Pitch Boss Docs"><meta property="og:description" content="Hand the whole setup to Claude. You answer a few questions; Claude installs everything."><meta property="og:url" content="https://freelance.mikee.ai/docs/install-with-claude/"><meta property="og:type" content="website"><meta property="og:image" content="https://freelance.mikee.ai/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://freelance.mikee.ai/og.png"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><link rel="canonical" href="https://freelance.mikee.ai/docs/install-with-claude/"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,30..100;1,9..144,400..800,30..100&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><title>Install with Claude — the easy path — Cold Pitch Boss Docs</title><link rel="stylesheet" href="/_astro/admin.Byswt10d.css">
+<style>body.cpb-blurred main>*:not(#cpb-gate),body.cpb-blurred footer{filter:blur(6px);pointer-events:none;-webkit-user-select:none;-moz-user-select:none;user-select:none}
+</style><script src="/_mikee-nav.js" async></script><script src="/_mikee-tracking.js" async></script></head> <body class="min-h-screen flex flex-col font-sans bg-paper text-ink"> <!-- Editorial top rule --> <div class="border-t-2 border-ink"></div> <header class="bg-paper border-b border-ink-rule sticky top-0 z-30 backdrop-blur-sm bg-paper/95"> <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between"> <a href="/" class="group flex items-center gap-2.5"> <!-- Logomark: an editorial "CP" ligature in ink with a red dot --> <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"> <rect x="0.5" y="0.5" width="33" height="33" rx="3" fill="#1a1a1a"></rect> <text x="17" y="22.5" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="18" fill="#f5f1e8" font-style="italic">cpb</text> <circle cx="27.5" cy="6.5" r="2" fill="#c8392e"></circle> </svg> <span class="font-display text-[1.15rem] font-semibold tracking-tightest">
+Cold Pitch <span class="italic">Boss</span> </span> </a> <nav class="flex items-center gap-1 text-sm font-medium"> <a href="/course" class="px-3 py-2 rounded text-ink-muted hover:text-ink hover:bg-paper-deep/40 transition">Course</a> <a href="/docs" class="px-3 py-2 rounded text-ink-muted hover:text-ink hover:bg-paper-deep/40 transition">Docs</a> <a href="/download" class="ml-2 px-4 py-2 rounded bg-ink text-paper hover:bg-editorial transition">Download</a> </nav> </div> </header> <main class="flex-1">  <div id="cpb-gate" class="hidden fixed inset-0 z-50 bg-ink/85 backdrop-blur-md flex items-center justify-center px-4" aria-modal="true" role="dialog"> <div class="bg-paper max-w-md w-full rounded shadow-2xl p-8 relative border-t-4 border-editorial"> <div class="section-label">Subscribe to read</div> <h2 class="mt-3 h-display text-2xl md:text-3xl leading-tight">One email. <span class="accent-italic">Everything unlocks.</span></h2> <ul class="mt-5 text-sm text-ink-muted space-y-2"> <li class="flex items-start gap-2.5"> <svg class="w-4 h-4 mt-0.5 text-editorial flex-shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+The 10-module course on cold-pitching for freelancers
+</li> <li class="flex items-start gap-2.5"> <svg class="w-4 h-4 mt-0.5 text-editorial flex-shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+The agent (30 KB zip, MIT licensed)
+</li> <li class="flex items-start gap-2.5"> <svg class="w-4 h-4 mt-0.5 text-editorial flex-shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+Full docs + "install with Claude" prompt
+</li> </ul> <form id="cpb-gate-form" class="mt-6 space-y-3" autocomplete="on"> <label class="block"> <input type="email" name="email" required inputmode="email" autocomplete="email" class="w-full rounded border-2 border-ink/15 px-4 py-3 focus:border-editorial focus:ring-0 outline-none bg-paper-light placeholder-ink-subtle" placeholder="you@yourco.com"> </label> <input type="hidden" name="source" value="/docs/install-with-claude"> <button type="submit" class="w-full px-5 py-3.5 rounded bg-ink text-paper font-semibold hover:bg-editorial transition text-base">
+Unlock everything →
+</button> <p id="cpb-gate-error" class="text-sm text-editorial-deep hidden"></p> </form> <div class="mt-5 pt-4 border-t border-ink-rule flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-muted font-mono"> <span>· No payment</span> <span>· No spam</span> <span>· 1-click unsubscribe</span> <span>· Never sold</span> </div> </div> </div> <script>
+(() => {
+  const gate = document.getElementById("cpb-gate");
+  const form = document.getElementById("cpb-gate-form");
+  const err = document.getElementById("cpb-gate-error");
+  const body = document.body;
+
+  function reveal() {
+    gate.classList.add("hidden");
+    body.classList.remove("overflow-hidden");
+    body.classList.remove("cpb-blurred");
+  }
+  function show() {
+    gate.classList.remove("hidden");
+    body.classList.add("overflow-hidden");
+    body.classList.add("cpb-blurred");
+    setTimeout(() => {
+      const e = form.querySelector('input[name="email"]');
+      if (e) e.focus();
+    }, 50);
+  }
+
+  body.classList.add("cpb-blurred");
+
+  // Canonical pipeline: cookie set by Caddy on successful POST to /api/leads/coldpitch
+  const _unlocked = document.cookie.split(";").some((c) => c.trim().startsWith("coldpitch_unlocked=1"));
+  if (_unlocked) reveal(); else show();
+
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    err.classList.add("hidden");
+    const fd = new FormData(form);
+    const payload = {
+      email: (fd.get("email") || "").toString(),
+      source: (fd.get("source") || "").toString(),
+    };
+    const btn = form.querySelector("button[type=submit]");
+    btn.disabled = true;
+    btn.textContent = "Sending…";
+    try {
+      const r = await fetch("/api/leads/coldpitch", {
+        method: "POST",
+        credentials: "include",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, hp: "" }),
+      });
+      const d = await r.json();
+      if (!r.ok || !d.ok) throw new Error(d.error || "subscribe_failed");
+      reveal();
+    } catch (e) {
+      err.textContent = e && e.message === "invalid_email"
+        ? "That email looks off — double-check and try again."
+        : "Something went wrong. Try again in a moment.";
+      err.classList.remove("hidden");
+      btn.disabled = false;
+      btn.textContent = "Unlock everything →";
+    }
+  });
+})();
+</script>  <div id="cpb-sticky" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-40 px-4 w-full sm:w-auto max-w-2xl"> <div class="bg-ink text-paper rounded shadow-2xl px-5 py-4 flex flex-wrap items-center gap-4 border-l-4 border-editorial"> <div class="flex-1 min-w-0"> <div class="text-sm font-display font-semibold">Got the agent yet?</div> <div class="text-xs text-paper/60 font-mono">One zip, one prompt to Claude, you're set.</div> </div> <a href="/download/" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-editorial text-paper font-semibold text-sm hover:bg-editorial-deep transition whitespace-nowrap">
+Download
+<svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 3a.75.75 0 01.75.75v8.69l2.72-2.72a.75.75 0 111.06 1.06l-4 4a.75.75 0 01-1.06 0l-4-4a.75.75 0 111.06-1.06l2.72 2.72V3.75A.75.75 0 0110 3z" clip-rule="evenodd"></path></svg> </a> <button id="cpb-sticky-close" aria-label="Dismiss" class="text-paper/60 hover:text-paper text-lg leading-none px-1">&times;</button> </div> </div> <script>
+(() => {
+  const cta = document.getElementById("cpb-sticky");
+  const close = document.getElementById("cpb-sticky-close");
+  const DISMISS_KEY = "cpb_sticky_dismissed_at";
+  const dismissed = +(localStorage.getItem(DISMISS_KEY) || 0);
+  if (dismissed && Date.now() - dismissed < 24 * 60 * 60 * 1000) return;
+  if (location.pathname.startsWith("/download")) return;
+  // Cookie-based check — surface CTA only to subscribed visitors.
+  const _isSub = document.cookie.split(";").some((c) => c.trim().startsWith("coldpitch_unlocked=1"));
+  Promise.resolve({ subscribed: _isSub })
+    .then((d) => {
+      if (!d || !d.subscribed) return;
+      let shown = false;
+      const onScroll = () => {
+        if (shown) return;
+        const h = document.documentElement;
+        const ratio = h.scrollTop / (h.scrollHeight - h.clientHeight);
+        if (ratio > 0.3) {
+          cta.classList.remove("hidden");
+          shown = true;
+          window.removeEventListener("scroll", onScroll);
+        }
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+    })
+    .catch(() => {});
+  close.addEventListener("click", () => {
+    cta.classList.add("hidden");
+    localStorage.setItem(DISMISS_KEY, String(Date.now()));
+  });
+})();
+</script> <div class="max-w-6xl mx-auto px-6 py-12 grid lg:grid-cols-[16rem,1fr] gap-12"> <aside class="hidden lg:block"> <div class="sticky top-24"> <div class="section-label">Docs</div> <ol class="mt-4 space-y-0.5"> <li> <a href="/docs/install-with-claude" class="block text-sm rounded px-3 py-2 transition bg-ink text-paper font-medium"> <span class="font-mono text-[10px] mr-2 text-editorial-tint">№ 00</span> Install with Claude — the easy path </a> </li><li> <a href="/docs/install" class="block text-sm rounded px-3 py-2 transition text-ink-muted hover:text-ink hover:bg-paper-deep/40"> <span class="font-mono text-[10px] mr-2 text-editorial">№ 01</span> Installing by hand </a> </li><li> <a href="/docs/quickstart" class="block text-sm rounded px-3 py-2 transition text-ink-muted hover:text-ink hover:bg-paper-deep/40"> <span class="font-mono text-[10px] mr-2 text-editorial">№ 02</span> Quickstart — your first pitch in 15 minutes </a> </li><li> <a href="/docs/architecture" class="block text-sm rounded px-3 py-2 transition text-ink-muted hover:text-ink hover:bg-paper-deep/40"> <span class="font-mono text-[10px] mr-2 text-editorial">№ 03</span> How it works (architecture) </a> </li> </ol> </div> </aside> <article class="min-w-0"> <h1 class="h-display text-3xl md:text-5xl leading-tight">Install with Claude — the easy path</h1> <p class="mt-3 text-lg md:text-xl text-ink-muted italic font-display">Hand the whole setup to Claude. You answer a few questions; Claude installs everything.</p> <hr class="my-10 border-ink-rule"> <div class="prose prose-lg max-w-none font-sans"> <h1 id="install-with-claude--the-easy-path">Install with Claude — the easy path</h1>
+<p>If you’ve never set up a Python project before, this is the way. You download the zip, paste a prompt into Claude, and Claude walks you through every step — extracting the files, creating the virtual environment, installing the browser, setting up Gmail authentication, writing your Ideal Client Profile, and running the first test pass.</p>
+<p>You don’t need to understand any of the commands. You just need to follow what Claude tells you.</p>
+<h2 id="two-flavors-of-claude-work">Two flavors of Claude work</h2>
+<p>There are two ways to do this. Pick the one that fits.</p>
+<h3 id="option-a--claude-code-most-automated">Option A — Claude Code (most automated)</h3>
+<p><strong>What it is.</strong> Claude Code is Anthropic’s command-line assistant. It can actually <em>run</em> commands on your machine — create folders, install packages, start the browser, edit files. If you already have it installed, this is by far the smoothest path. You paste the prompt once, and Claude does most of the work without you needing to copy commands back and forth.</p>
+<p><strong>Install it from:</strong> <a href="https://claude.com/product/claude-code">claude.com/product/claude-code</a></p>
+<h3 id="option-b--claudeai-chat-works-for-anyone">Option B — Claude.ai chat (works for anyone)</h3>
+<p><strong>What it is.</strong> Just the regular Claude chat at <a href="https://claude.ai">claude.ai</a>. It can’t run commands directly, so it’ll give you each command to copy-paste into your own terminal. Slightly more clicking, but no installation required.</p>
+<p>Either way, the prompt is the same.</p>
+<h2 id="the-prompt">The prompt</h2>
+<p>Copy this entire block. Paste it into Claude (Code or chat). Hit send.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>I just downloaded cold-pitch-boss.zip from freelance.mikee.ai. It's an</span></span>
+<span class="line"><span>open-source AI agent that researches prospects and writes cold-outreach</span></span>
+<span class="line"><span>emails for me (a freelancer/creator).</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Please install and set it up for me, end-to-end:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. Find the zip in my Downloads folder (or wherever I saved it) and</span></span>
+<span class="line"><span>   extract it to ~/cold-pitch-boss.</span></span>
+<span class="line"><span>2. Create a Python virtual environment in that folder and install</span></span>
+<span class="line"><span>   everything in requirements.txt.</span></span>
+<span class="line"><span>3. Install Playwright's Chromium browser (the agent uses it for</span></span>
+<span class="line"><span>   prospect research).</span></span>
+<span class="line"><span>4. Walk me through Gmail OAuth setup: tell me exactly what to click</span></span>
+<span class="line"><span>   in Google Cloud Console to create a Desktop OAuth client, then</span></span>
+<span class="line"><span>   help me save the credentials.json in the right place.</span></span>
+<span class="line"><span>5. Help me write my Ideal Client Profile YAML by asking me about my</span></span>
+<span class="line"><span>   business, my target customers, and the kind of writing I want to</span></span>
+<span class="line"><span>   be hired for. Fill in cold_pitch_agent/icp_example.yaml's</span></span>
+<span class="line"><span>   structure based on my answers.</span></span>
+<span class="line"><span>6. Help me log into LinkedIn once so the agent has a persistent</span></span>
+<span class="line"><span>   session.</span></span>
+<span class="line"><span>7. Run a dry-run pass over the three sample prospects in</span></span>
+<span class="line"><span>   examples/prospects_example.json — just to confirm everything</span></span>
+<span class="line"><span>   works. (Drafts only — never auto-send during setup.)</span></span>
+<span class="line"><span>8. Show me my Gmail drafts and walk me through reviewing them.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Notes:</span></span>
+<span class="line"><span>- ANTHROPIC_API_KEY is required (mine is at console.anthropic.com).</span></span>
+<span class="line"><span>- Default mode is drafts-only. Never send emails without my explicit</span></span>
+<span class="line"><span>  approval.</span></span>
+<span class="line"><span>- If anything fails, diagnose and tell me what you need from me —</span></span>
+<span class="line"><span>  don't just retry blindly.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Read the README.md inside the zip first — it has the architecture</span></span>
+<span class="line"><span>and constraints you should follow.</span></span></code></pre>
+<h2 id="what-happens-next">What happens next</h2>
+<p>Claude will:</p>
+<ol>
+<li><strong>Ask if it can read your filesystem</strong> (Claude Code does this automatically; Claude.ai will tell you the commands to run yourself).</li>
+<li><strong>Find or ask where you saved the zip</strong> — most likely <code>~/Downloads/cold-pitch-boss.zip</code>.</li>
+<li><strong>Unzip it into <code>~/cold-pitch-boss/</code></strong> (or wherever you want).</li>
+<li><strong>Check your Python version</strong> — needs 3.10 or newer. If yours is older, Claude will tell you how to upgrade.</li>
+<li><strong>Create a virtual environment and install the dependencies</strong> — <code>flask</code>, <code>playwright</code>, <code>anthropic</code>, <code>google-api-python-client</code>, and a handful of others. Takes about 90 seconds.</li>
+<li><strong>Install the Chromium browser</strong> Playwright uses — another minute or two.</li>
+<li><strong>Walk you through Google Cloud setup</strong> — Claude will tell you exactly which buttons to click in <code>console.cloud.google.com</code> to create a Desktop OAuth client. About 5 minutes of clicking, mostly waiting for pages to load.</li>
+<li><strong>Interview you about your business</strong> — Claude asks questions like <em>what industry do you write for? what kind of content? what’s your typical engagement length?</em> and fills in your ICP YAML based on the answers. About 10 minutes of conversation.</li>
+<li><strong>Open a browser for the LinkedIn login</strong> — Claude tells the agent to launch Chromium, you log into LinkedIn once manually, and the cookies are saved for future research runs.</li>
+<li><strong>Run a dry-run pass</strong> — three sample prospects (fake companies in the examples). The agent researches them in the browser, scores them against your ICP, drafts pitches for the ones that pass, and saves drafts to your Gmail. <strong>No emails are sent.</strong></li>
+<li><strong>Open your Gmail drafts</strong> and walk you through reading the output. This is where you sanity-check that the pitches sound like you and adjust if needed.</li>
+</ol>
+<p>Total time: usually 30–45 minutes the first time. Most of that is the OAuth setup and the ICP interview, both of which only happen once.</p>
+<h2 id="after-the-setup-is-done">After the setup is done</h2>
+<p>You’ll have a working agent. From then on, your normal flow is:</p>
+<ol>
+<li>Add new prospects to <code>my_prospects.json</code> (companies you want to pitch).</li>
+<li>Run <code>python -m cold_pitch_agent.agent --icp my_icp.yaml --prospects my_prospects.json --max 15</code>.</li>
+<li>Review the drafts in Gmail.</li>
+<li>Send the ones you like. (Or pass <code>--send</code> once you trust the output.)</li>
+</ol>
+<p>That’s the whole job.</p>
+<h2 id="if-claude-gets-stuck">If Claude gets stuck</h2>
+<p>It happens. The most common failure modes:</p>
+<ul>
+<li><strong>“Python 3.10 not found”</strong> — Tell Claude your OS (Mac/Windows/Linux) and ask it to give you the install command for your platform. On Mac: <code>brew install python@3.12</code>. On Ubuntu: <code>sudo apt install python3.12 python3.12-venv</code>.</li>
+<li><strong>“playwright install chromium” fails</strong> — Usually a network blip. Ask Claude to retry. If it fails again, ask Claude to install the system dependencies first: <code>sudo apt-get install libnss3 libxss1 libasound2</code> on Linux, nothing extra on Mac.</li>
+<li><strong>Gmail OAuth verification screen</strong> — When you first authorize, Google may say “This app isn’t verified.” Click <em>Advanced → Go to (your app) (unsafe)</em>. The “unsafe” warning is just because it’s your own app, not a published one — you can trust yourself.</li>
+<li><strong>Anthropic API key not found</strong> — Get one at <code>console.anthropic.com</code>. New accounts get $5 of free credit, which is hundreds of pitches.</li>
+</ul>
+<p>If something else breaks, paste the error back to Claude and it’ll figure it out.</p>
+<h2 id="what-if-i-dont-want-to-install-anything">What if I don’t want to install anything?</h2>
+<p>Then read the <a href="/course">course</a> first to see if this approach is right for you. The agent only makes sense if you’re going to actually use it weekly. If you just want to learn the framework and write your own pitches by hand, the 10-module course is all you need — no install, no API key, no zip.</p> </div> <nav class="mt-16 pt-8 border-t-2 border-ink-rule grid sm:grid-cols-2 gap-4 text-sm"> <span class="hidden sm:block"></span> <a href="/docs/install" class="group rounded p-5 border-2 border-ink/10 hover:border-editorial transition bg-paper-light text-right"> <div class="text-xs text-ink-subtle font-mono uppercase tracking-widest">Next →</div> <div class="font-display font-semibold mt-1 group-hover:text-editorial transition">Installing by hand</div> </a> </nav> </article> </div>  </main> <footer class="bg-paper-light border-t border-ink-rule mt-16"> <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-10 text-sm"> <div class="md:col-span-2"> <div class="flex items-center gap-2 mb-3"> <svg width="24" height="24" viewBox="0 0 34 34" fill="none"> <rect x="0.5" y="0.5" width="33" height="33" rx="3" fill="#1a1a1a"></rect> <text x="17" y="22.5" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="18" fill="#f5f1e8" font-style="italic">cpb</text> <circle cx="27.5" cy="6.5" r="2" fill="#c8392e"></circle> </svg> <span class="font-display text-base font-semibold tracking-tightest">Cold Pitch <span class="italic">Boss</span></span> </div> <p class="text-ink-muted max-w-md leading-relaxed">
+An open-source AI agent for freelance writers and creators who want to find clients without grinding job boards. Free forever. MIT licensed.
+</p> </div> <div> <div class="font-display font-semibold mb-3 text-ink">The system</div> <ul class="space-y-1.5 text-ink-muted"> <li><a href="/" class="hover:text-editorial transition">Overview</a></li> <li><a href="/download" class="hover:text-editorial transition">Download</a></li> <li><a href="/docs" class="hover:text-editorial transition">Docs</a></li> <li><a href="/docs/install-with-claude" class="hover:text-editorial transition">Install with Claude</a></li> </ul> </div> <div> <div class="font-display font-semibold mb-3 text-ink">The course</div> <ul class="space-y-1.5 text-ink-muted"> <li><a href="/course" class="hover:text-editorial transition">All modules</a></li> <li><a href="/course/what-cold-pitching-is" class="hover:text-editorial transition">Start at module 1</a></li> </ul> </div> </div> <div class="border-t border-ink-rule"> <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between text-xs text-ink-subtle gap-2 font-mono"> <span>© 2026 mikee.ai · MIT licensed · made with too much coffee</span> <span>Not affiliated with any other cold-pitching course or trainer.</span> </div> </div> </footer> </body></html>
